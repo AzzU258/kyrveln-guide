@@ -1,0 +1,13 @@
+{
+  "name": "kyrveln-ky1-guide",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mobile-first KYRVELN KY-1 sewing machine tutorial website",
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --bind 0.0.0.0",
+    "qr": "node scripts/generate-qr.mjs"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

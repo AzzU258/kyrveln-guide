@@ -1,0 +1,19 @@
+{
+  "name": "KYRVELN KY-1 — Sewing Machine Guide",
+  "short_name": "KYRVELN Guide",
+  "description": "The official KYRVELN KY-1 sewing machine guide.",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f8fc",
+  "theme_color": "#15305a",
+  "icons": [
+    {
+      "src": "./assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
