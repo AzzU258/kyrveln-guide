@@ -12,23 +12,23 @@ await mkdir(outputDirectory, { recursive: true });
 await Promise.all([
   QRCode.toFile(pngPath, url, {
     color: {
-      dark: "#15305aFF",
-      light: "#f4f8fcFF",
+      dark: "#000000FF",
+      light: "#FFFFFFFF",
     },
-    errorCorrectionLevel: "H",
-    margin: 4,
-    width: 1200,
+    errorCorrectionLevel: "M",
+    margin: 6,
+    width: 1600,
   }),
   QRCode.toString(
     url,
     {
       type: "svg",
       color: {
-        dark: "#15305a",
-        light: "#f4f8fc",
+        dark: "#000000",
+        light: "#ffffff",
       },
-      errorCorrectionLevel: "H",
-      margin: 4,
+      errorCorrectionLevel: "M",
+      margin: 6,
     },
   ).then((svg) => writeFile(svgPath, svg)),
 ]);
